@@ -6,6 +6,8 @@ Implements a console menu to interact with the cryptography functions exported
 by the crypto module.
 If you are a student, you shouldn't need to change anything in this file.
 """
+import utils.transport
+import utils.session
 from crypto import (encrypt_caesar, decrypt_caesar,
                     encrypt_vigenere, decrypt_vigenere,
                     encrypt_scytale, decrypt_scytale,
